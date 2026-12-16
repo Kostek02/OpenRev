@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Buy path",
+    "steps": [
+      { "type": "page", "match": "equals", "value": "/", "label": "Home" },
+      { "type": "page", "match": "equals", "value": "/pricing", "label": "Pricing" },
+      { "type": "goal", "value": "initiate_checkout", "label": "Checkout" },
+      { "type": "goal", "value": "payment", "label": "Payment" }
+    ]
+  }
+]

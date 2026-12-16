@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Calculator path",
+    "steps": [
+      { "type": "page", "match": "equals", "value": "/", "label": "Home" },
+      { "type": "goal", "value": "see_the_year", "label": "See the year" },
+      { "type": "goal", "value": "share_results", "label": "Share" }
+    ]
+  }
+]

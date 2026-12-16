@@ -4,6 +4,8 @@ dist/
 .vercel/
 .dev.vars
 .env
+.env.sites
+.openrev-cookie
 data/
 *.db
 *.db-shm

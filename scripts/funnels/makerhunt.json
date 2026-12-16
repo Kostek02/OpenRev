@@ -1,0 +1,58 @@
+[
+  {
+    "name": "List path",
+    "steps": [
+      { "type": "page", "match": "equals", "value": "/", "label": "Home" },
+      { "type": "page", "match": "equals", "value": "/auth", "label": "Auth" },
+      { "type": "goal", "value": "signup", "label": "Signup" },
+      { "type": "goal", "value": "submit_start", "label": "Open submit" },
+      { "type": "goal", "value": "submit_success", "label": "Submit success" }
+    ]
+  },
+  {
+    "name": "Pay path",
+    "steps": [
+      { "type": "goal", "value": "pricing_seen", "label": "Pricing seen" },
+      { "type": "goal", "value": "initiate_checkout", "label": "Checkout" },
+      { "type": "goal", "value": "payment", "label": "Payment" }
+    ]
+  },
+  {
+    "name": "Share loop",
+    "steps": [
+      { "type": "page", "match": "starts_with", "value": "/projects/", "label": "Listing" },
+      { "type": "goal", "value": "share_link", "label": "Copy link" },
+      { "type": "goal", "value": "upvote", "label": "Upvote" }
+    ]
+  },
+  {
+    "name": "Battle path",
+    "steps": [
+      { "type": "page", "match": "starts_with", "value": "/battles", "label": "Battles" },
+      { "type": "goal", "value": "battle_vote", "label": "Battle vote" }
+    ]
+  },
+  {
+    "name": "Claim path",
+    "steps": [
+      { "type": "page", "match": "starts_with", "value": "/projects/", "label": "Listing" },
+      { "type": "goal", "value": "claim_start", "label": "Claim start" },
+      { "type": "goal", "value": "claim_success", "label": "Claimed" }
+    ]
+  },
+  {
+    "name": "Engage loop",
+    "steps": [
+      { "type": "page", "match": "starts_with", "value": "/projects/", "label": "Listing" },
+      { "type": "goal", "value": "comment", "label": "Comment" },
+      { "type": "goal", "value": "visit_website", "label": "Visit site" }
+    ]
+  },
+  {
+    "name": "Raffle path",
+    "steps": [
+      { "type": "page", "match": "equals", "value": "/raffle", "label": "Raffle" },
+      { "type": "goal", "value": "raffle_claim", "label": "Task claim" }
+    ]
+  }
+]

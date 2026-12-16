@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Signup path",
+    "steps": [
+      { "type": "goal", "value": "signup", "label": "Signup" },
+      { "type": "goal", "value": "initiate_checkout", "label": "Checkout" },
+      { "type": "goal", "value": "payment", "label": "Payment" }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Unlock path",
+    "steps": [
+      { "type": "page", "match": "equals", "value": "/", "label": "Home" },
+      { "type": "goal", "value": "initiate_checkout", "label": "Checkout" },
+      { "type": "goal", "value": "payment", "label": "Payment" }
+    ]
+  },
+  {
+    "name": "Signup path",
+    "steps": [
+      { "type": "page", "match": "equals", "value": "/auth", "label": "Auth" },
+      { "type": "goal", "value": "signup", "label": "Signup" }
+    ]
+  }
+]

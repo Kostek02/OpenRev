@@ -69,5 +69,10 @@
     "world-atlas": "^2.0.2",
     "wouter": "^3.13.0",
     "wrangler": "^4.152.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261019.1": true,
+    "fsevents@2.3.3": true
   }
 }

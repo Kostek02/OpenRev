@@ -26,6 +26,7 @@
   // and SMTP_PASSWORD (secret), with OPENREV_EMAIL_FROM. See docs/self-hosting/configuration.md#email.
   "vars": {
     "DISABLE_SIGNUP": "false",
-    "PUBLIC_URL": "https://openrev.kljr-dev.workers.dev"
+    "PUBLIC_URL": "https://openrev.kljr-dev.workers.dev",
+    "RETENTION_DAYS": "180"
   }
 }
